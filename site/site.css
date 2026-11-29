@@ -16917,3 +16917,7 @@ html body .site-footer .ft-org a {
     padding-right: 10px;
   }
 }
+.who-f {
+  margin: 0 0 14px;
+  color: var(--ink-soft);
+}
