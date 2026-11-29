@@ -16875,3 +16875,45 @@ html body .site-footer .ft-org a {
   color: var(--ink);
   border-color: var(--ink);
 }
+@media (min-width: 1181px) and (max-width: 1599px) {
+  .site-header .nav {
+    gap: 8px;
+  }
+  .site-header .brand {
+    width: 210px;
+    flex: 0 0 auto;
+  }
+  .site-header .brand-logo {
+    width: 100%;
+    height: auto;
+  }
+  .site-header .nav-links a.nav-plain,
+  .site-header .nav-links .dd-btn {
+    padding-left: 6px;
+    padding-right: 6px;
+    letter-spacing: 0.06em;
+  }
+  .site-header .nav-cta .btn {
+    padding-left: 12px;
+    padding-right: 12px;
+    letter-spacing: 0.06em;
+  }
+}
+@media (min-width: 1181px) and (max-width: 1279px) {
+  .site-header .nav {
+    gap: 4px;
+  }
+  .site-header .brand {
+    width: 170px;
+  }
+  .site-header .nav-links a.nav-plain,
+  .site-header .nav-links .dd-btn {
+    padding-left: 5px;
+    padding-right: 5px;
+    letter-spacing: 0.04em;
+  }
+  .site-header .nav-cta .btn {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
