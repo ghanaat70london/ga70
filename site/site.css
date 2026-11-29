@@ -16921,3 +16921,43 @@ html body .site-footer .ft-org a {
   margin: 0 0 14px;
   color: var(--ink-soft);
 }
+.org-logo {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: clamp(24px, 5vw, 56px);
+  background: #fff;
+  border: 1px solid rgba(22, 32, 27, 0.08);
+  border-radius: 6px;
+}
+.org-logo img {
+  width: min(240px, 60%);
+  height: auto;
+  border-radius: 4px;
+}
+.w2-f:has(.org-li) {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.w2-f p.org-li {
+  margin: auto 0 0;
+  padding-top: 8px;
+}
+.org-note {
+  max-width: 60ch;
+  margin: 32px auto 0;
+  text-align: center;
+  color: var(--ink-soft);
+}
+#interopa p.lead.org-wide {
+  max-width: none;
+  text-wrap: pretty;
+}
+.org-close {
+  text-align: center;
+  justify-items: center;
+}
+.org-close .btn-row {
+  justify-content: center;
+}
