@@ -16825,10 +16825,6 @@ html body .site-footer .ft-org a {
   line-height: 1.1;
   text-wrap: balance;
 }
-.who-lead {
-  margin: 0 0 18px;
-  color: var(--ink-soft);
-}
 .who-row {
   display: flex;
   gap: 14px;
@@ -16856,18 +16852,6 @@ html body .site-footer .ft-org a {
   letter-spacing: 0.14em;
   text-align: center;
   color: var(--gold-ink);
-}
-.who-list {
-  margin: 6px 0 20px;
-  padding: 14px 0 0 20px;
-  border-top: 1px solid rgba(22, 32, 27, 0.12);
-  display: grid;
-  gap: 6px;
-  font-size: 0.95rem;
-}
-.who-list a {
-  color: var(--gold-ink);
-  font-weight: 600;
 }
 .who-x {
   position: absolute;
