@@ -3074,7 +3074,7 @@ SITE_CONFIG.register = { ghanaday: "/ghana-day#interest", sunday: "/women-of-the
     '<span class="eyebrow">Akwaaba</span>' +
     '<h2 id="who-h">Who is behind Ghana at 70 UK</h2>' +
     '<p class="who-f">Founded by Asantewaa-Gloria Ayim and Adwoa Agyemang.</p>' +
-    '<div class="who-row"><img src="/images/partners/ghanaian-londoners.webp" alt="Ghanaian Londoners Network logo" width="56" height="60"><p><b>Organised by Ghanaian Londoners Network</b>Founded by Adwoa Agyemang in 2009.</p></div>' +
+    '<div class="who-row"><span class="who-pair"><img src="/images/partners/ghanaian-londoners.webp" alt="Ghanaian Londoners Network logo" width="56" height="60"><img src="/images/partners/golden-links.webp" alt="Golden Links, Ghanaian Londoners Network badge" width="56" height="56"></span><p><b>Organised by Ghanaian Londoners Network</b>Founded by Adwoa Agyemang in 2009.</p></div>' +
     '<div class="who-row"><span class="who-mark" aria-hidden="true">INTEROPA</span><p><b>Delivered and underwritten by INTEROPA</b>Twice awarded the Queens Award for Enterprise. Asantewaa-Gloria Ayim is its Commercial Director.</p></div>' +
     '<div class="btn-row"><a class="btn gold" href="/organisers" data-who-close>Meet the organisers</a><button class="btn line" type="button" data-who-close>Continue</button></div>';
   var done = function () {

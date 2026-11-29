@@ -16961,3 +16961,27 @@ html body .site-footer .ft-org a {
 .org-close .btn-row {
   justify-content: center;
 }
+.org-logo-pair {
+  grid-auto-flow: column;
+  gap: clamp(16px, 4vw, 40px);
+}
+.org-logo-pair img {
+  width: min(200px, 100%);
+}
+.spl-logo-pair a {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.who-pair {
+  flex: 0 0 56px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.who-pair img {
+  display: block;
+  width: 48px;
+  height: auto;
+}
