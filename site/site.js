@@ -3058,3 +3058,44 @@ SITE_CONFIG.register = { ghanaday: "/ghana-day#interest", sunday: "/women-of-the
     });
   }
 })();
+(function () {
+  var p = location.pathname.replace(/\.html$/, "").replace(/\/$/, "");
+  if (/^\/(thank-you|privacy|terms|404)$/.test(p) || !window.HTMLDialogElement) return;
+  var seen = null;
+  try {
+    seen = localStorage.getItem("ga70-who");
+  } catch {}
+  if (seen) return;
+  var phone = (window.SITE_CONFIG && SITE_CONFIG.contactPhone) || "+44 7824 555307";
+  var d = document.createElement("dialog");
+  d.className = "who-dlg";
+  d.setAttribute("aria-labelledby", "who-h");
+  d.innerHTML =
+    '<button class="who-x" type="button" aria-label="Close" data-who-close>×</button>' +
+    '<span class="eyebrow">Akwaaba</span>' +
+    '<h2 id="who-h">Wondering who the organisers are?</h2>' +
+    '<p class="who-lead">Good question. Many of us have paid for a big name and a beautiful venue, then had a night that fell apart. So here is exactly who is responsible for this one.</p>' +
+    '<div class="who-row"><img src="/images/partners/ghanaian-londoners.webp" alt="Ghanaian Londoners Network logo" width="56" height="60"><p><b>Organised by Ghanaian Londoners Network</b>Founded by Adwoa Agyemang in 2009. More than thirty community events for Ghanaians in London.</p></div>' +
+    '<div class="who-row"><span class="who-mark" aria-hidden="true">INTEROPA</span><p><b>Delivered and underwritten by INTEROPA</b>A UK events company since 1974, twice awarded the Queens Award for Enterprise. Trusted by the Spanish national football team, Champions League clubs and the Pirelli Calendar.</p></div>' +
+    '<ul class="who-list"><li>We start on time, at the published time.</li><li>Dinner is served at your table, and we ask your dietary needs when you book.</li><li>Tickets are sold only on this website. If we cancel, you get your money back in full.</li><li>A real person to call before you book: Asantewaa on <a href="tel:' + phone.replace(/\s/g, "") + '">' + phone + '</a>.</li></ul>' +
+    '<div class="btn-row"><a class="btn gold" href="/partners#organisers" data-who-close>Meet the organisers</a><button class="btn line" type="button" data-who-close>Continue to the site</button></div>';
+  var done = function () {
+    try {
+      localStorage.setItem("ga70-who", "1");
+    } catch {}
+    if (d.open) d.close();
+  };
+  d.addEventListener("click", function (e) {
+    if (e.target === d || e.target.closest("[data-who-close]")) done();
+  });
+  d.addEventListener("cancel", function () {
+    try {
+      localStorage.setItem("ga70-who", "1");
+    } catch {}
+  });
+  setTimeout(function () {
+    if (document.querySelector("dialog[open]")) return;
+    document.body.appendChild(d);
+    d.showModal();
+  }, 1500);
+})();
