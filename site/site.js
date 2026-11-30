@@ -1441,7 +1441,7 @@ SITE_CONFIG.register = { ghanaday: "/ghana-day#interest", sunday: "/women-of-the
       valid:
         "This ticket is for The Royal Jubilee Gala only: Friday 5 March 2027, 18:30 to 00:30, Banking Hall, London. It does not include the Ghana Day Festival or Women of the Motherland, which are separate events with their own tickets.",
       tone: "black",
-      line: "Banking Hall · Tables of ten · The Ghanaian inspired dinner, the band and the midnight toast · Traditional wear, Kente or Black Tie",
+      line: "Banking Hall · Tables of ten · The Ghanaian inspired dinner, the band and the midnight toast · Traditional wear, Kente, agbada, kaftan or Black Tie",
       presets: [
         [1, "1"],
         [2, "2"],
