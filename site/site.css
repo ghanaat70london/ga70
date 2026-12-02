@@ -17002,3 +17002,11 @@ html body .site-footer .ft-org a {
 @media (max-width:480px){.hd-cols{grid-template-columns:1fr}}
 .hd-cols .dc-col h3{color:#8a6a1c}
 .dc-col li a{color:inherit;text-decoration:underline;text-decoration-color:#d4a62a;text-underline-offset:3px}
+/* WhatsApp float */
+.wa-float{position:fixed;z-index:45;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(86px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 14px;background:#0b2a1f;color:#fff;border:1px solid rgba(246,219,134,.45);text-decoration:none;font-family:var(--heavy);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;transition:opacity .35s,transform .35s,visibility .35s,background .2s}
+.wa-float svg{color:#25d366;flex:none}
+.wa-float:hover,.wa-float:focus-visible{background:#123d2d;color:#fff}
+.wa-float:focus-visible{outline:2px solid #f3d27a;outline-offset:3px}
+html.ft-in .wa-float,html.nav-open .wa-float,html.in-reg .wa-float{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(24px)}
+@media (max-width:700px){.wa-float{right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));width:52px;height:52px;padding:0;justify-content:center}.wa-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.has-mobile-cta .wa-float{bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
+@media print{.wa-float{display:none}}
