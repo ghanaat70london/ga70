@@ -17010,3 +17010,4 @@ html body .site-footer .ft-org a {
 html.ft-in .wa-float,html.nav-open .wa-float,html.in-reg .wa-float{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(24px)}
 @media (max-width:700px){.wa-float{right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));width:52px;height:52px;padding:0;justify-content:center}.wa-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.has-mobile-cta .wa-float{bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
 @media print{.wa-float{display:none}}
+.hn-story{max-width:46rem;margin:52px auto 0;text-align:center;font-family:var(--display,Georgia,serif);font-style:italic;font-size:clamp(19px,2vw,23px);line-height:1.55;color:var(--ink,#16201b);text-wrap:pretty}
